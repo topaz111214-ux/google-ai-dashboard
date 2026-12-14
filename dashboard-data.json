@@ -1,0 +1,505 @@
+{
+  "dataVersion": "1.25",
+  "appVersion": "1.24",
+  "updatedAt": "2026-12-14",
+  "downloadPageUrl": "",
+  "changelog": "V1.25 オンライン更新動作確認版（ワンクリック最新化テスト）",
+  "idMigrations": {
+    "google-whisk": "google-flow"
+  },
+  "deprecatedIds": [
+    "gemini-code-assist"
+  ],
+  "categories": [
+    { "id": "all", "label": "すべて" },
+    { "id": "ai-agents", "label": "🚀 AIエージェント・コアAI" },
+    { "id": "creative", "label": "🎨 クリエイティブ・生成メディア" },
+    { "id": "workspace", "label": "📝 Google Workspace" },
+    { "id": "developer", "label": "💻 開発・コーディング・AIラボ" },
+    { "id": "management", "label": "🏠 管理・ストレージ・特典" }
+  ],
+  "intentChips": [
+    { "id": "new1210", "label": "🆕 12/10 追加・最新", "title": "🆕 2026年12月10日 追加・最新アップデート機能", "isNew": true },
+    { "id": "coding", "label": "💻 アプリ・コード開発", "title": "💻 アプリ・コード開発におすすめのツール" },
+    { "id": "research", "label": "🔎 リサーチ・資料分析", "title": "🔎 リサーチ・資料分析におすすめのツール" },
+    { "id": "video", "label": "🎬 動画・画像・音楽生成", "title": "🎬 動画・画像・音楽生成におすすめのツール" },
+    { "id": "office", "label": "📝 メール・書類・会議", "title": "📝 メール・書類・会議におすすめのツール" },
+    { "id": "account", "label": "🛡️ 容量・クレジット・特典確認", "title": "🛡️ 容量・クレジット・特典管理" }
+  ],
+  "intentFilters": {
+    "new1210": ["google-pics", "nano-banana", "google-stitch", "gemini-minis", "chat", "keep", "google-earth", "antigravity", "notebooklm", "google-flow"],
+    "coding": ["antigravity", "antigravity-docs", "jules", "gemini-cli", "ai-studio", "google-stitch", "firebase-studio", "colab", "android-studio"],
+    "research": ["gemini", "gemini-deep-research", "notebooklm", "gemini-gems", "gemini-minis", "gemini-scheduled", "gemini-live", "google-ai-mode", "google-earth", "drive", "looker-studio"],
+    "video": ["google-flow", "google-flow-music", "google-pics", "nano-banana", "google-labs-fx", "google-vids", "google-photos"],
+    "office": ["gmail", "chat", "docs", "sheets", "slides", "meet", "keep", "calendar", "drive", "looker-studio", "chrome-ai", "gemini-minis"],
+    "account": ["google-one", "google-ai-plans", "google-health", "google-passwords", "google-ai-mobile", "developer-program", "cloud-console", "youtube", "google-home"]
+  },
+  "services": [
+    {
+      "id": "antigravity",
+      "title": "Google Antigravity 2.0",
+      "url": "https://antigravity.google/",
+      "category": "ai-agents",
+      "icon": "🚀",
+      "tag": "AIエージェント開発基盤",
+      "perk": "Remote /swarm 対応",
+      "command": "agy",
+      "featured": true,
+      "desc": "Googleのエージェントファースト開発プラットフォーム（IDE / デスクトップ / CLI）。Remote Agentsの/swarm並列実行・クラウドシェル・Gemini 4対応で自律開発を実行。"
+    },
+    {
+      "id": "antigravity-docs",
+      "title": "Antigravity ドキュメント",
+      "url": "https://antigravity.google/docs",
+      "category": "ai-agents",
+      "icon": "📘",
+      "tag": "スキル・MCP・設定ガイド",
+      "perk": "公式リファレンス",
+      "desc": "Antigravityのスキル作成、MCPサーバー連携、ワークフロー・スウォーム運用、CLI (`agy`) の公式マニュアル。"
+    },
+    {
+      "id": "gemini",
+      "title": "Gemini",
+      "url": "https://gemini.google.com/",
+      "category": "ai-agents",
+      "icon": "✨",
+      "tag": "Gemini 4 / 新プラグイン",
+      "perk": "利用上限 約4倍",
+      "featured": true,
+      "desc": "最新Gemini 4世代（Hydrogen / Carbon / Neon）の拡張枠。Productivity・Travel・Business等の新プラグイン（@メンション）、Canvas共同編集、Scheduled Actionsを利用。"
+    },
+    {
+      "id": "gemini-deep-research",
+      "title": "Gemini Deep Research",
+      "url": "https://gemini.google.com/app",
+      "category": "ai-agents",
+      "icon": "🔎",
+      "tag": "自律型ディープリサーチ",
+      "perk": "1日20回 拡張枠",
+      "desc": "数百のWebソースを自律的に調査・統合し、出典付きの網羅的レポートを自動作成（Pro拡張枠）。ドキュメントへのエクスポートもワンクリック。"
+    },
+    {
+      "id": "notebooklm",
+      "title": "Gemini Notebook (旧 NotebookLM)",
+      "url": "https://notebook.google.com/",
+      "category": "ai-agents",
+      "icon": "📓",
+      "tag": "Gemini 4・Comic生成",
+      "perk": "Web検索オフ切替対応",
+      "featured": true,
+      "desc": "Gemini 4推論モデル統合（幻覚93%減）。最大600資料分析、Web検索オフ切替、音声概要に加え、Nano Banana 3で資料をマンガ化するComic生成機能に対応。"
+    },
+    {
+      "id": "gemini-gems",
+      "title": "Gems マネージャー",
+      "url": "https://gemini.google.com/gems/view",
+      "category": "ai-agents",
+      "icon": "💎",
+      "tag": "カスタムAIアシスタント",
+      "perk": "無制限カスタム",
+      "desc": "業務手順や知識ファイルを組み込んだ専用AI（Gem）を作成・管理。定型業務や専門相談をワンクリックで呼び出し。"
+    },
+    {
+      "id": "gemini-minis",
+      "title": "Gemini Minis（ミニ）",
+      "url": "https://workspace.google.com/solutions/ai/",
+      "category": "ai-agents",
+      "icon": "🧩",
+      "tag": "同僚AIエージェント（Personal / Team）",
+      "perk": "12/9発表 (Workspace Preview)",
+      "isNew": true,
+      "desc": "2026年12月9日発表の特化型「同僚AIエージェント」。Personal Minis（個人用）とTeam Minis（専用アドレス等でチーム参加）をノーコード作成しWorkspace上で協働（※法人向けGeminiエージェント中心にプレビュー提供）。"
+    },
+    {
+      "id": "gemini-scheduled",
+      "title": "Scheduled Actions（定期実行）",
+      "url": "https://gemini.google.com/scheduled",
+      "category": "ai-agents",
+      "icon": "⏰",
+      "tag": "AI自動スケジュール実行",
+      "perk": "Pro 自動化機能",
+      "desc": "指定した日時・曜日・毎日のスケジュールでGeminiに情報収集・記事作成・レポート生成を自動実行させるタスク管理画面。"
+    },
+    {
+      "id": "gemini-live",
+      "title": "Gemini Live（音声・テキスト併用）",
+      "url": "https://gemini.google.com/app",
+      "category": "ai-agents",
+      "icon": "🎙️",
+      "tag": "12/12 新UI・音声+入力併用",
+      "perk": "Pro 音声会話",
+      "desc": "12/12より順次展開の新UIでは、音声会話を継続したままテキスト入力欄（Ask Gemini）での指示出しが可能。カメラ・画面共有でのリアルタイム相談にも対応。"
+    },
+    {
+      "id": "google-ai-mode",
+      "title": "Google 検索 AI モード",
+      "url": "https://search.google/",
+      "category": "ai-agents",
+      "icon": "🌐",
+      "tag": "次世代AI検索",
+      "perk": "Nano Banana 3 連携",
+      "desc": "複雑な比較・調査・多段階の質問をGoogle検索上で直接AIが深掘り回答（※アカウント・地域により表示条件が異なります）。"
+    },
+    {
+      "id": "google-flow",
+      "title": "Google Flow",
+      "url": "https://flow.google.com/",
+      "category": "creative",
+      "icon": "🎬",
+      "tag": "Omni Flash 1.2 / Veo 3.1 Lite",
+      "perk": "1,000クレジット/月",
+      "featured": true,
+      "desc": "AIクリエイティブスタジオ。12/5アップデートでOmni Flash 1.2・Veo 3.1 Liteへモデル刷新。毎月1,000 AIクレジットで動画・画像を一貫制作。"
+    },
+    {
+      "id": "google-flow-music",
+      "title": "Google Flow Music",
+      "url": "https://www.flowmusic.app/",
+      "category": "creative",
+      "icon": "🎵",
+      "tag": "AI音楽・BGM生成スタジオ",
+      "perk": "MusicFX 後継",
+      "desc": "旧MusicFXから進化したGoogleのAI音楽生成スタジオ。プロンプトやムード指定で高品質なオリジナル楽曲・BGMを生成・編集。"
+    },
+    {
+      "id": "google-pics",
+      "title": "Google Pics",
+      "url": "https://pics.google.com/",
+      "category": "creative",
+      "icon": "🖌️",
+      "tag": "AI画像デザイン・レイヤー編集",
+      "perk": "Workspace 連携",
+      "featured": true,
+      "isNew": true,
+      "desc": "Nano Banana 3搭載のAI画像作成・共同編集ツール。オブジェクト分割・レイヤー編集・透過背景に対応し、DocsやSlidesへ直接連携。"
+    },
+    {
+      "id": "nano-banana",
+      "title": "Nano Banana 3",
+      "url": "https://gemini.google.com/",
+      "category": "creative",
+      "icon": "🍌",
+      "tag": "レイヤー編集・高精度画像生成",
+      "perk": "2026年12月最新",
+      "featured": true,
+      "isNew": true,
+      "desc": "2026年12月登場の最新画像モデル。画像をレイヤー分解してオブジェクト移動・削除・色変更・文字修正が可能。Pro枠では最大10枚同時生成・比較に対応。"
+    },
+    {
+      "id": "google-labs-fx",
+      "title": "Google Labs (FX ハブ)",
+      "url": "https://labs.google/fx",
+      "category": "creative",
+      "icon": "🎨",
+      "tag": "Flow / 生成メディア案内",
+      "perk": "Google Labs",
+      "desc": "Google FlowやGoogle Flow Musicなど、Google Labs発の最新生成メディアツール群へアクセスできる公式ハブ。"
+    },
+    {
+      "id": "google-vids",
+      "title": "Google Vids",
+      "url": "https://vids.google.com/",
+      "category": "creative",
+      "icon": "📽️",
+      "tag": "AI動画作成（最大15秒クリップ）",
+      "perk": "12月アップデート",
+      "desc": "ドライブ資料からストーリーボード・台本・ナレーションを自動構築。プロンプトから最大15秒の高精細動画クリップ生成に対応。"
+    },
+    {
+      "id": "google-photos",
+      "title": "Google フォト",
+      "url": "https://photos.google.com/",
+      "category": "creative",
+      "icon": "🖼️",
+      "tag": "写真AI編集・5TB保存",
+      "perk": "5TB + AI編集拡大",
+      "desc": "大容量クラウド保存に加え、写真からの動画生成・AIリミックス・消しゴムマジックなど高度な生成AI編集機能の上限を拡大。"
+    },
+    {
+      "id": "gmail",
+      "title": "Gmail",
+      "url": "https://mail.google.com/",
+      "category": "workspace",
+      "icon": "✉️",
+      "tag": "AI Inbox・音声下書き",
+      "perk": "12月アップデート",
+      "desc": "新「AI Inbox」で重要スレッドを自動整理・要約。音声コマンドでの下書き作成や文脈に沿った返信提案をサイドパネルから実行。"
+    },
+    {
+      "id": "chat",
+      "title": "Google Chat",
+      "url": "https://chat.google.com/",
+      "category": "workspace",
+      "icon": "💬",
+      "tag": "AI Inbox・会話要約",
+      "perk": "Workspace 統合",
+      "isNew": true,
+      "desc": "未読スペースや長文スレッドをGeminiが瞬時に要約。AI Inbox連携による優先メッセージ抽出や返信下書きサポートを実行。"
+    },
+    {
+      "id": "docs",
+      "title": "Google ドキュメント",
+      "url": "https://docs.google.com/",
+      "category": "workspace",
+      "icon": "📄",
+      "tag": "文書作成・Nano Banana 3",
+      "perk": "Gemini 統合",
+      "desc": "「文書作成サポート」や音声入力で企画書・記事・議事録を生成。Nano Banana 3による挿絵生成やドライブ資料参照執筆に対応。"
+    },
+    {
+      "id": "sheets",
+      "title": "Google スプレッドシート",
+      "url": "https://sheets.google.com/",
+      "category": "workspace",
+      "icon": "📊",
+      "tag": "Sheets Canvas・分析",
+      "perk": "12月アップデート",
+      "desc": "プロンプトから表をミニアプリ化するSheets Canvas、管理表自動生成、複雑な数式作成、売上・KPIデータの傾向分析に対応。"
+    },
+    {
+      "id": "slides",
+      "title": "Google スライド",
+      "url": "https://slides.google.com/",
+      "category": "workspace",
+      "icon": "📽",
+      "tag": "一括デッキ編集・画像生成",
+      "perk": "12月アップデート",
+      "desc": "1プロンプトでプレゼン全体の構成・レイアウト・内容を一括修正可能。Nano Banana 3による高品質なスライド用画像生成にも対応。"
+    },
+    {
+      "id": "meet",
+      "title": "Google Meet",
+      "url": "https://meet.google.com/",
+      "category": "workspace",
+      "icon": "📹",
+      "tag": "会議メモ・AIビデオ要約",
+      "perk": "Gemini 統合",
+      "desc": "リアルタイム文字起こし・自動議事録作成・ナレーション付きショートビデオ要約（順次展開）・AI背景生成に対応。"
+    },
+    {
+      "id": "keep",
+      "title": "Google Keep",
+      "url": "https://keep.google.com/",
+      "category": "workspace",
+      "icon": "📝",
+      "tag": "音声AIメモ・リスト作成",
+      "perk": "Workspace 統合",
+      "isNew": true,
+      "desc": "音声コマンドや短いメモから買い物・タスク・持ち物リストをAIが自動構造化。外出先でのアイデア記録に最適。"
+    },
+    {
+      "id": "calendar",
+      "title": "Google カレンダー",
+      "url": "https://calendar.google.com/",
+      "category": "workspace",
+      "icon": "📅",
+      "tag": "予定管理・AI連携",
+      "perk": "Gemini 連携",
+      "desc": "Geminiからの予定作成・空き時間検索・会議前の関連メール/資料ブリーフィング連携。"
+    },
+    {
+      "id": "drive",
+      "title": "Google ドライブ",
+      "url": "https://drive.google.com/",
+      "category": "workspace",
+      "icon": "📁",
+      "tag": "5TB・ファイル横断AI検索",
+      "perk": "5TB ストレージ",
+      "desc": "5TBの大容量クラウドストレージ。保存したPDF・ドキュメント・フォルダ全体をGeminiで横断検索・要約・画像生成連携。"
+    },
+    {
+      "id": "looker-studio",
+      "title": "Google Looker Studio",
+      "url": "https://lookerstudio.google.com/",
+      "category": "workspace",
+      "icon": "📈",
+      "tag": "BIダッシュボード・売上可視化",
+      "perk": "無料BI連携",
+      "desc": "GoogleスプレッドシートやSearch Consoleのデータを接続し、自動更新されるレポート・分析ダッシュボードを作成。"
+    },
+    {
+      "id": "chrome-ai",
+      "title": "Gemini in Chrome",
+      "url": "https://www.google.com/chrome/",
+      "category": "workspace",
+      "icon": "🧭",
+      "tag": "自動ブラウジング・要約",
+      "perk": "Pro 先行機能",
+      "desc": "閲覧中ページの要約・複数タブの比較・定型Web操作をアシストするChrome統合AIおよび自動ブラウジング機能。"
+    },
+    {
+      "id": "jules",
+      "title": "Google Jules",
+      "url": "https://jules.google/",
+      "category": "developer",
+      "icon": "🤖",
+      "tag": "自律コーディングエージェント",
+      "perk": "⚠️ 2026/12/31 終了予定",
+      "desc": "GitHubリポジトリ連携の非同期AI開発エージェント（※2026年12月31日をもって提供終了予定。今後はAntigravity Remote Agentsへの移行を推奨）。"
+    },
+    {
+      "id": "gemini-cli",
+      "title": "Gemini CLI",
+      "url": "https://geminicli.com/",
+      "category": "developer",
+      "icon": "💻",
+      "tag": "ターミナルAIエージェント",
+      "perk": "オープンソース (API利用)",
+      "command": "gemini",
+      "desc": "ターミナルからファイル操作・コマンド実行・コード修正を対話的に行うオープンソースCLI（※個人向けProクォータは終了。APIキーまたはAntigravity CLI `agy` を利用）。"
+    },
+    {
+      "id": "ai-studio",
+      "title": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "category": "developer",
+      "icon": "🧪",
+      "tag": "Gemini 4 / Transcribe-1",
+      "perk": "月$10 クレジット付帯",
+      "desc": "Gemini 4・Nano Banana 3・高精度文字起こし(gemini-transcribe-1)等のプロトタイピングやAPIキー発行。Pro特典の月$10 Cloudクレジット対象。"
+    },
+    {
+      "id": "google-stitch",
+      "title": "Google Stitch",
+      "url": "https://stitch.withgoogle.com/",
+      "category": "developer",
+      "icon": "🧵",
+      "tag": "AI UIデザイン・コード生成",
+      "perk": "Google Labs 公開中",
+      "isNew": true,
+      "desc": "自然言語プロンプトや参考画像からアプリ・WebのUIデザインとフロントエンドコード（HTML/CSS・Tailwind・React等）を自動生成するGoogle Labs製ツール。"
+    },
+    {
+      "id": "firebase-studio",
+      "title": "Firebase Studio",
+      "url": "https://firebase.studio/",
+      "category": "developer",
+      "icon": "🔥",
+      "tag": "クラウドAI開発環境",
+      "perk": "⚠️ 2027/3/22 終了予定",
+      "desc": "ブラウザ完結のクラウドIDE（※2026年6月に新規作成停止済み、2027年3月22日完全終了予定。既存プロジェクトの移行・エクスポート用）。"
+    },
+    {
+      "id": "colab",
+      "title": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "category": "developer",
+      "icon": "🐍",
+      "tag": "Python・GPU・機械学習",
+      "perk": "200計算単位/月",
+      "desc": "毎月200コンピューティング単位付与。高性能GPU/アクセラレータでの長時間実行とAIコーディング支援を利用可能。"
+    },
+    {
+      "id": "android-studio",
+      "title": "Gemini in Android Studio",
+      "url": "https://developer.android.com/studio/gemini/overview",
+      "category": "developer",
+      "icon": "📱",
+      "tag": "AndroidアプリAI開発",
+      "perk": "エージェント拡張枠",
+      "desc": "Androidアプリ開発におけるエージェント型コード生成、Compose UIプレビュー修正、クラッシュ原因分析。"
+    },
+    {
+      "id": "developer-program",
+      "title": "Google Developer Program",
+      "url": "https://developers.google.com/program",
+      "category": "developer",
+      "icon": "🛠️",
+      "tag": "Premium開発者特典",
+      "perk": "Pro 付帯特典",
+      "desc": "Google AI Proに付帯するGoogle Developer Program Premium特典、Cloudクレジットや学習リソースを管理。"
+    },
+    {
+      "id": "cloud-console",
+      "title": "Google Cloud Console",
+      "url": "https://console.cloud.google.com/",
+      "category": "developer",
+      "icon": "☁️",
+      "tag": "API・GCPプロジェクト管理",
+      "perk": "クレジット連携",
+      "desc": "Gemini API・Vertex AI・Firebase・Cloud Runなどのプロジェクト管理、利用量・課金アラートの確認。"
+    },
+    {
+      "id": "google-one",
+      "title": "Google One ダッシュボード",
+      "url": "https://one.google.com/",
+      "category": "management",
+      "icon": "🛡️",
+      "tag": "契約・5TB容量・クレジット",
+      "perk": "ファミリー最大5人",
+      "featured": true,
+      "desc": "Google AI Proの契約状況、5TBストレージ空き容量、月次AIクレジット残高、最大5人のファミリー共有を一括管理。"
+    },
+    {
+      "id": "google-ai-plans",
+      "title": "Google AI プラン特典一覧",
+      "url": "https://one.google.com/about/google-ai-plans/",
+      "category": "management",
+      "icon": "🎁",
+      "tag": "最新特典・上限確認",
+      "perk": "公式プラン詳細",
+      "desc": "Google AI Proに含まれる最新機能・モデル上限・AIクレジット追加購入オプションの公式確認ページ。"
+    },
+    {
+      "id": "google-health",
+      "title": "Google Health Coach",
+      "url": "https://health.google/",
+      "category": "management",
+      "icon": "❤️",
+      "tag": "Health Premium 特典",
+      "perk": "Pro 無料付帯",
+      "desc": "Gemini搭載のパーソナルAI健康コーチ。Google AI Pro会員はGoogle Health Premiumを追加料金なしで利用可能。"
+    },
+    {
+      "id": "google-passwords",
+      "title": "Google パスワード マネージャー",
+      "url": "https://passwords.google.com/",
+      "category": "management",
+      "icon": "🔐",
+      "tag": "認証情報・パスキー管理",
+      "perk": "セキュリティ管理",
+      "desc": "複数のAIツール・クラウドサービス・開発ポータルのログイン情報とパスキーを一元管理・安全チェック。"
+    },
+    {
+      "id": "google-ai-mobile",
+      "title": "Google AI Pro モバイルアプリ",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
+      "category": "management",
+      "icon": "📲",
+      "tag": "Android / iOS アプリ連携",
+      "perk": "スマホでもPro枠",
+      "desc": "スマホ版Gemini・Gemini Notebook・Google Oneアプリからも同じGoogleアカウントでPro拡張上限・音声Live・カメラ相談を利用。"
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/",
+      "category": "management",
+      "icon": "▶️",
+      "tag": "動画学習・Premium Lite特典",
+      "perk": "※地域条件により対象外あり",
+      "desc": "動画視聴・Gemini Notebookソース活用（※YouTube Premium Lite特典は対象地域・条件により適用範囲が異なります）。"
+    },
+    {
+      "id": "google-home",
+      "title": "Google Home (Web)",
+      "url": "https://home.google.com/",
+      "category": "management",
+      "icon": "🏠",
+      "tag": "Gemini for Home",
+      "perk": "Saved Info・12月拡張",
+      "desc": "Google Home Premium特典による30日間の履歴・AIオートメーション管理。12月よりSaved Info・カメラ自然言語検索や国際展開が拡大。"
+    },
+    {
+      "id": "google-earth",
+      "title": "Google Earth (AI機能)",
+      "url": "https://earth.google.com/",
+      "category": "management",
+      "icon": "🌍",
+      "tag": "地理空間AIクエリ拡張",
+      "perk": "Pro クエリ枠拡大 (※地域条件あり)",
+      "isNew": true,
+      "desc": "Google Earth上でのAIによる地理・地図データ解析クエリの上限が拡大されるPro特典（※一部地域先行・順次展開）。"
+    }
+  ]
+}

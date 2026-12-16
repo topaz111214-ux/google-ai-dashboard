@@ -1,9 +1,9 @@
 {
-  "dataVersion": "1.25",
+  "dataVersion": "1.26",
   "appVersion": "1.24",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "downloadPageUrl": "",
-  "changelog": "V1.25 オンライン更新動作確認版（ワンクリック最新化テスト）",
+  "changelog": "12/14〜15最新対応（Gemini Agentタブ・Windows版Alt+Gミニチャット・Decision 2・Antigravity Workspace/Colab対応・Meetダークモード等）",
   "idMigrations": {
     "google-whisk": "google-flow"
   },
@@ -19,7 +19,7 @@
     { "id": "management", "label": "🏠 管理・ストレージ・特典" }
   ],
   "intentChips": [
-    { "id": "new1210", "label": "🆕 12/10 追加・最新", "title": "🆕 2026年12月10日 追加・最新アップデート機能", "isNew": true },
+    { "id": "new1216", "label": "🆕 12/16 最新アップデート", "title": "🆕 2026年12月14日〜16日 追加・最新アップデート機能", "isNew": true },
     { "id": "coding", "label": "💻 アプリ・コード開発", "title": "💻 アプリ・コード開発におすすめのツール" },
     { "id": "research", "label": "🔎 リサーチ・資料分析", "title": "🔎 リサーチ・資料分析におすすめのツール" },
     { "id": "video", "label": "🎬 動画・画像・音楽生成", "title": "🎬 動画・画像・音楽生成におすすめのツール" },
@@ -27,11 +27,11 @@
     { "id": "account", "label": "🛡️ 容量・クレジット・特典確認", "title": "🛡️ 容量・クレジット・特典管理" }
   ],
   "intentFilters": {
-    "new1210": ["google-pics", "nano-banana", "google-stitch", "gemini-minis", "chat", "keep", "google-earth", "antigravity", "notebooklm", "google-flow"],
+    "new1216": ["gemini-agent-tab", "gemini-windows-app", "antigravity", "ai-studio", "colab", "meet", "calendar", "gemini-minis", "google-pics", "nano-banana"],
     "coding": ["antigravity", "antigravity-docs", "jules", "gemini-cli", "ai-studio", "google-stitch", "firebase-studio", "colab", "android-studio"],
-    "research": ["gemini", "gemini-deep-research", "notebooklm", "gemini-gems", "gemini-minis", "gemini-scheduled", "gemini-live", "google-ai-mode", "google-earth", "drive", "looker-studio"],
+    "research": ["gemini", "gemini-agent-tab", "gemini-windows-app", "gemini-deep-research", "notebooklm", "gemini-gems", "gemini-minis", "gemini-scheduled", "gemini-live", "google-ai-mode", "google-earth", "drive", "looker-studio"],
     "video": ["google-flow", "google-flow-music", "google-pics", "nano-banana", "google-labs-fx", "google-vids", "google-photos"],
-    "office": ["gmail", "chat", "docs", "sheets", "slides", "meet", "keep", "calendar", "drive", "looker-studio", "chrome-ai", "gemini-minis"],
+    "office": ["gmail", "chat", "docs", "sheets", "slides", "meet", "keep", "calendar", "drive", "looker-studio", "chrome-ai", "gemini-minis", "gemini-windows-app"],
     "account": ["google-one", "google-ai-plans", "google-health", "google-passwords", "google-ai-mobile", "developer-program", "cloud-console", "youtube", "google-home"]
   },
   "services": [
@@ -41,11 +41,12 @@
       "url": "https://antigravity.google/",
       "category": "ai-agents",
       "icon": "🚀",
-      "tag": "AIエージェント開発基盤",
-      "perk": "Remote /swarm 対応",
+      "tag": "Workspace統合・Colab対応",
+      "perk": "12/15 大幅拡張",
       "command": "agy",
       "featured": true,
-      "desc": "Googleのエージェントファースト開発プラットフォーム（IDE / デスクトップ / CLI）。Remote Agentsの/swarm並列実行・クラウドシェル・Gemini 4対応で自律開発を実行。"
+      "isNew": true,
+      "desc": "Googleのエージェントファースト開発基盤。12/15よりGoogle Workspaceアカウントへ直接統合（GCP設定不要）＆Google Colabでの`agy`実行に公式対応。"
     },
     {
       "id": "antigravity-docs",
@@ -67,6 +68,31 @@
       "perk": "利用上限 約4倍",
       "featured": true,
       "desc": "最新Gemini 4世代（Hydrogen / Carbon / Neon）の拡張枠。Productivity・Travel・Business等の新プラグイン（@メンション）、Canvas共同編集、Scheduled Actionsを利用。"
+    },
+    {
+      "id": "gemini-agent-tab",
+      "title": "Gemini Agent タブ（新UI）",
+      "url": "https://gemini.google.com/app",
+      "category": "ai-agents",
+      "icon": "🧭",
+      "tag": "連続文脈・自律Web/アプリ操作",
+      "perk": "12/14 展開開始 (※順次)",
+      "featured": true,
+      "isNew": true,
+      "desc": "2026年12月14日展開の専用エージェントタブ。会話をリセットせず文脈を保持し、Gmail・カレンダー・ドライブ横断操作や配送・フライト等のバックグラウンドWeb処理を実行（※米国・加・豪・韓から順次）。"
+    },
+    {
+      "id": "gemini-windows-app",
+      "title": "Gemini デスクトップ (Windows)",
+      "url": "https://gemini.google.com/",
+      "category": "ai-agents",
+      "icon": "🪟",
+      "tag": "Alt+G ミニチャット・画面共有",
+      "perk": "12/15 大型強化",
+      "command": "Alt + G",
+      "featured": true,
+      "isNew": true,
+      "desc": "12/15強化のWindows版デスクトップアプリ。作業中すぐ開ける「Alt+G ミニチャット」、特定アプリの「ウィンドウ共有」相談、PC内ローカルフォルダの安全な直接連携に対応。"
     },
     {
       "id": "gemini-deep-research",
@@ -272,9 +298,10 @@
       "url": "https://meet.google.com/",
       "category": "workspace",
       "icon": "📹",
-      "tag": "会議メモ・AIビデオ要約",
-      "perk": "Gemini 統合",
-      "desc": "リアルタイム文字起こし・自動議事録作成・ナレーション付きショートビデオ要約（順次展開）・AI背景生成に対応。"
+      "tag": "ダークモード・会議AI要約",
+      "perk": "12/15 UI刷新",
+      "isNew": true,
+      "desc": "12/15よりWebトップ画面にダークモード追加＆添付ファイル操作を改善。リアルタイム文字起こし・自動議事録作成・ショートビデオ要約・AI背景生成に対応。"
     },
     {
       "id": "keep",
@@ -293,9 +320,10 @@
       "url": "https://calendar.google.com/",
       "category": "workspace",
       "icon": "📅",
-      "tag": "予定管理・AI連携",
-      "perk": "Gemini 連携",
-      "desc": "Geminiからの予定作成・空き時間検索・会議前の関連メール/資料ブリーフィング連携。"
+      "tag": "一時タイムゾーン切替・AI連携",
+      "perk": "12/15 新機能",
+      "isNew": true,
+      "desc": "12/15よりメイン設定を変えず別タイムゾーンを一時表示できる切替機能を追加。Geminiからの予定作成・空き時間検索・会議前ブリーフィング連携に対応。"
     },
     {
       "id": "drive",
@@ -354,9 +382,10 @@
       "url": "https://aistudio.google.com/",
       "category": "developer",
       "icon": "🧪",
-      "tag": "Gemini 4 / Transcribe-1",
-      "perk": "月$10 クレジット付帯",
-      "desc": "Gemini 4・Nano Banana 3・高精度文字起こし(gemini-transcribe-1)等のプロトタイピングやAPIキー発行。Pro特典の月$10 Cloudクレジット対象。"
+      "tag": "Gemini 4 / Decision 2",
+      "perk": "12/15 Decision 2公開",
+      "isNew": true,
+      "desc": "12/15リリースの高速判定モデル「Gemini Decision 2」（Yes/No・選択確率・ルーブリック採点）やGemini 4・Nano Banana 3のプロトタイピング＆API発行。月$10クレジット対象。"
     },
     {
       "id": "google-stitch",
@@ -385,9 +414,11 @@
       "url": "https://colab.research.google.com/",
       "category": "developer",
       "icon": "🐍",
-      "tag": "Python・GPU・機械学習",
-      "perk": "200計算単位/月",
-      "desc": "毎月200コンピューティング単位付与。高性能GPU/アクセラレータでの長時間実行とAIコーディング支援を利用可能。"
+      "tag": "Antigravity CLI (agy) 対応",
+      "perk": "12/15 公式サポート",
+      "command": "agy",
+      "isNew": true,
+      "desc": "12/15よりAntigravity CLI（`agy`）を公式サポートし、ブラウザ上のクラウドGPUでエージェント開発を実行可能。毎月200コンピューティング単位付与。"
     },
     {
       "id": "android-studio",

@@ -1,9 +1,9 @@
 {
-  "dataVersion": "1.26",
+  "dataVersion": "1.27",
   "appVersion": "1.24",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "downloadPageUrl": "",
-  "changelog": "12/14〜15最新対応（Gemini Agentタブ・Windows版Alt+Gミニチャット・Decision 2・Antigravity Workspace/Colab対応・Meetダークモード等）",
+  "changelog": "12/16〜17最新対応（Gemini Live 1 / Duplex 1・Mac版Computer Use無料開放・Project Genie 4・Pillowfort追加等）",
   "idMigrations": {
     "google-whisk": "google-flow"
   },
@@ -19,7 +19,7 @@
     { "id": "management", "label": "🏠 管理・ストレージ・特典" }
   ],
   "intentChips": [
-    { "id": "new1216", "label": "🆕 12/16 最新アップデート", "title": "🆕 2026年12月14日〜16日 追加・最新アップデート機能", "isNew": true },
+    { "id": "new1217", "label": "🆕 12/17 最新アップデート", "title": "🆕 2026年12月14日〜17日 追加・最新アップデート機能", "isNew": true },
     { "id": "coding", "label": "💻 アプリ・コード開発", "title": "💻 アプリ・コード開発におすすめのツール" },
     { "id": "research", "label": "🔎 リサーチ・資料分析", "title": "🔎 リサーチ・資料分析におすすめのツール" },
     { "id": "video", "label": "🎬 動画・画像・音楽生成", "title": "🎬 動画・画像・音楽生成におすすめのツール" },
@@ -27,11 +27,11 @@
     { "id": "account", "label": "🛡️ 容量・クレジット・特典確認", "title": "🛡️ 容量・クレジット・特典管理" }
   ],
   "intentFilters": {
-    "new1216": ["gemini-agent-tab", "gemini-windows-app", "antigravity", "ai-studio", "colab", "meet", "calendar", "gemini-minis", "google-pics", "nano-banana"],
+    "new1217": ["gemini-live", "gemini-mac-app", "gemini-agent-tab", "gemini-windows-app", "ai-studio", "project-genie", "pillowfort", "antigravity", "colab", "meet", "calendar"],
     "coding": ["antigravity", "antigravity-docs", "jules", "gemini-cli", "ai-studio", "google-stitch", "firebase-studio", "colab", "android-studio"],
-    "research": ["gemini", "gemini-agent-tab", "gemini-windows-app", "gemini-deep-research", "notebooklm", "gemini-gems", "gemini-minis", "gemini-scheduled", "gemini-live", "google-ai-mode", "google-earth", "drive", "looker-studio"],
-    "video": ["google-flow", "google-flow-music", "google-pics", "nano-banana", "google-labs-fx", "google-vids", "google-photos"],
-    "office": ["gmail", "chat", "docs", "sheets", "slides", "meet", "keep", "calendar", "drive", "looker-studio", "chrome-ai", "gemini-minis", "gemini-windows-app"],
+    "research": ["gemini", "gemini-agent-tab", "gemini-windows-app", "gemini-mac-app", "gemini-deep-research", "notebooklm", "gemini-gems", "gemini-minis", "gemini-scheduled", "gemini-live", "google-ai-mode", "google-earth", "drive", "looker-studio"],
+    "video": ["google-flow", "google-flow-music", "google-pics", "nano-banana", "google-labs-fx", "project-genie", "pillowfort", "google-vids", "google-photos"],
+    "office": ["gmail", "chat", "docs", "sheets", "slides", "meet", "keep", "calendar", "drive", "looker-studio", "chrome-ai", "gemini-minis", "gemini-windows-app", "gemini-mac-app"],
     "account": ["google-one", "google-ai-plans", "google-health", "google-passwords", "google-ai-mobile", "developer-program", "cloud-console", "youtube", "google-home"]
   },
   "services": [
@@ -95,6 +95,18 @@
       "desc": "12/15強化のWindows版デスクトップアプリ。作業中すぐ開ける「Alt+G ミニチャット」、特定アプリの「ウィンドウ共有」相談、PC内ローカルフォルダの安全な直接連携に対応。"
     },
     {
+      "id": "gemini-mac-app",
+      "title": "Gemini デスクトップ (Mac)",
+      "url": "https://gemini.google/mac",
+      "category": "ai-agents",
+      "icon": "🍎",
+      "tag": "Computer Use（PC自動操作）無料開放",
+      "perk": "12月 日本展開開始",
+      "featured": true,
+      "isNew": true,
+      "desc": "Apple Silicon Mac（macOS 15+）向けアプリ。仮想バックグラウンド画面でローカルファイルやアプリ・Web操作を自律実行する「Computer Use」が無料開放され、メール・メモ・リマインダー等と連携。"
+    },
+    {
       "id": "gemini-deep-research",
       "title": "Gemini Deep Research",
       "url": "https://gemini.google.com/app",
@@ -148,13 +160,14 @@
     },
     {
       "id": "gemini-live",
-      "title": "Gemini Live（音声・テキスト併用）",
+      "title": "Gemini Live 1（音声・全二重対話）",
       "url": "https://gemini.google.com/app",
       "category": "ai-agents",
       "icon": "🎙️",
-      "tag": "12/12 新UI・音声+入力併用",
-      "perk": "Pro 音声会話",
-      "desc": "12/12より順次展開の新UIでは、音声会話を継続したままテキスト入力欄（Ask Gemini）での指示出しが可能。カメラ・画面共有でのリアルタイム相談にも対応。"
+      "tag": "12/16 Live 1 / Duplex 1",
+      "perk": "12/16 大幅刷新",
+      "isNew": true,
+      "desc": "12/16発表のGemini Live 1（Gemini 4 Live基盤）でGmail・カレンダー・ドライブ・Webをまたぐ複数ステップの自律操作に対応。音声会話中のテキスト入力併用や、全二重対話（Duplex 1）へ進化。"
     },
     {
       "id": "google-ai-mode",
@@ -220,6 +233,28 @@
       "tag": "Flow / 生成メディア案内",
       "perk": "Google Labs",
       "desc": "Google FlowやGoogle Flow Musicなど、Google Labs発の最新生成メディアツール群へアクセスできる公式ハブ。"
+    },
+    {
+      "id": "project-genie",
+      "title": "Project Genie（Genie 4）",
+      "url": "https://labs.google/fx",
+      "category": "creative",
+      "icon": "🌍",
+      "tag": "インタラクティブ世界生成（Genie 4）",
+      "perk": "12月 新体験公開",
+      "isNew": true,
+      "desc": "Google LabsのGenie 4ベース世界生成プロジェクト。テキストや音声プロンプトで2D/3Dの仮想世界をリアルタイムに書き換えられる新体験（Wit & Wand・Calligraphy Realm等）を公開中。"
+    },
+    {
+      "id": "pillowfort",
+      "title": "Google Labs Pillowfort",
+      "url": "https://labs.google/pillowfort/",
+      "category": "creative",
+      "icon": "🎮",
+      "tag": "AI 2D/3Dゲーム生成キャンバス",
+      "perk": "12/3 新公開",
+      "isNew": true,
+      "desc": "2026年12月公開のGoogle Labs実験ツール。アイデアや簡単なスケッチから、そのまま遊べてリミックスも可能な2D/3Dゲームを自動生成できるゲーム制作キャンバス。"
     },
     {
       "id": "google-vids",
@@ -382,10 +417,10 @@
       "url": "https://aistudio.google.com/",
       "category": "developer",
       "icon": "🧪",
-      "tag": "Gemini 4 / Decision 2",
-      "perk": "12/15 Decision 2公開",
+      "tag": "Gemini 4 / Live Duplex 1 / Decision 2",
+      "perk": "12/16 Duplex 1公開",
       "isNew": true,
-      "desc": "12/15リリースの高速判定モデル「Gemini Decision 2」（Yes/No・選択確率・ルーブリック採点）やGemini 4・Nano Banana 3のプロトタイピング＆API発行。月$10クレジット対象。"
+      "desc": "12/16公開の全二重音声・映像モデル「Gemini Live Duplex 1」やLive 1（70言語以上対応）、12/15公開の「Gemini Decision 2」、Gemini 4・Nano Banana 3のプロトタイピング＆API発行。月$10クレジット対象。"
     },
     {
       "id": "google-stitch",
